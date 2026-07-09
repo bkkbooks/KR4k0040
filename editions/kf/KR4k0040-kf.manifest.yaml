@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR4k0040/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0040/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0040_000-kf.yaml, hash: 'sha256:afc5fb4c479f6bf1585fef9bf338ee287050c513d9a4af2981793fb8ba832746'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0040_000-kf.markers.yaml, hash: 'sha256:ef9efdbbf3a4b434484418595cc88d76c0dc15fb73bfc5e14ba2946bfdd771e7'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0040_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 13911
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 菜根譚
+  identifiers:
+    krp: KR4k0040
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0040.xml
+  edition:
+    short: kf
+hash: sha256:58386d5deede140de957618a4ab72eda482509b59854b32f5dadcddb569031c5
